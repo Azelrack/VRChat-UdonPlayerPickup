@@ -11,7 +11,6 @@ public class PickupTarget : UdonSharpBehaviour
     # region Fields
 
     private VRCPlayerApi _grabber;
-    private float _grabberHeight = 1f;
     private bool _isThrown = false;
     private Vector3 _releaseVelocity;
     private Vector3 _offset;
@@ -34,23 +33,26 @@ public class PickupTarget : UdonSharpBehaviour
     [SerializeField] private HumanBodyBones _boneToFollow;
 
     private VRCPlayerApi LocalPlayer => Networking.LocalPlayer;
-    private Vector3 HipsPosition => LocalPlayer.GetBonePosition(HumanBodyBones.Hips);
+    private Vector3 PlayerPosition => LocalPlayer.GetPosition();
     private bool AllowMoveToGetFree => _pickupCommonConfig.AllowMoveToGetFree;
     private float GetFreeThreshold => Math.Max(1, _pickupCommonConfig.GetFreeThreshold);
     private bool AllowStealingFromGrab => _pickupCommonConfig.AllowStealingFromGrab;
+    private float ReferenceSize => _pickupCommonConfig.ReferenceSize;
 
     #endregion
 
     #region Unity Messages
 
-    public override void PostLateUpdate()
+    private void FixedUpdate()
     {
         // Fixed velocity following the grabber's limb.
         if (_grabber != null)
         {
-            var grabberPosition = _grabber.GetBonePosition(_boneToFollow);
-            var direction = grabberPosition - HipsPosition - _offset;
-            LocalPlayer.SetVelocity(_followBoneSpeed * direction);
+            var grabberBonePosition = _grabber.GetBonePosition(_boneToFollow);
+            var direction = grabberBonePosition - PlayerPosition - _offset;
+            var distanceToBone = Vector3.Distance(grabberBonePosition, PlayerPosition);
+            distanceToBone = Math.Min(1, distanceToBone);
+            LocalPlayer.SetVelocity(_followBoneSpeed * direction * distanceToBone);
         }
         // Boosted velocity when grabber releases the target
         else if (_isThrown)
@@ -85,13 +87,6 @@ public class PickupTarget : UdonSharpBehaviour
         if (_grabber == player)
             _grabber = null;
     }
-
-    public override void OnAvatarEyeHeightChanged(VRCPlayerApi player, float prevEyeHeightAsMeters)
-    {
-        if (player == _grabber)
-            _grabberHeight = player.GetAvatarEyeHeightAsMeters();
-    }
-
 
     public override void InputMoveHorizontal(float value, UdonInputEventArgs args)
     {

@@ -699,7 +699,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 2100000, guid: 35630e38b4e5ffb40b44ec5348b4333f, type: 2}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
@@ -1727,7 +1727,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 2100000, guid: 35630e38b4e5ffb40b44ec5348b4333f, type: 2}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
@@ -1802,7 +1802,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 2100000, guid: 35630e38b4e5ffb40b44ec5348b4333f, type: 2}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
@@ -2369,7 +2369,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 2100000, guid: 35630e38b4e5ffb40b44ec5348b4333f, type: 2}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
@@ -2653,7 +2653,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 2100000, guid: 35630e38b4e5ffb40b44ec5348b4333f, type: 2}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
@@ -4056,6 +4056,11 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 21300000, guid: 39653119d27755f4d8c6850dbc840e18,
         type: 3}
+    - target: {fileID: 1850117669776078934, guid: 0d4f70eb95085ef439523e543c376582,
+        type: 3}
+      propertyPath: m_Material
+      value: 
+      objectReference: {fileID: 2100000, guid: 35630e38b4e5ffb40b44ec5348b4333f, type: 2}
     - target: {fileID: 4488871477256746127, guid: 0d4f70eb95085ef439523e543c376582,
         type: 3}
       propertyPath: m_Pivot.x
@@ -4465,6 +4470,11 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 21300000, guid: 606c3517c25984a4487035b93864daca,
         type: 3}
+    - target: {fileID: 1850117669776078934, guid: 0d4f70eb95085ef439523e543c376582,
+        type: 3}
+      propertyPath: m_Material
+      value: 
+      objectReference: {fileID: 2100000, guid: 35630e38b4e5ffb40b44ec5348b4333f, type: 2}
     - target: {fileID: 4488871477256746127, guid: 0d4f70eb95085ef439523e543c376582,
         type: 3}
       propertyPath: m_Pivot.x
@@ -4663,6 +4673,11 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 21300000, guid: 14177b84132762e4f8084c06b548cfcd,
         type: 3}
+    - target: {fileID: 1850117669776078934, guid: 0d4f70eb95085ef439523e543c376582,
+        type: 3}
+      propertyPath: m_Material
+      value: 
+      objectReference: {fileID: 2100000, guid: 35630e38b4e5ffb40b44ec5348b4333f, type: 2}
     - target: {fileID: 4488871477256746127, guid: 0d4f70eb95085ef439523e543c376582,
         type: 3}
       propertyPath: m_Pivot.x
@@ -4857,6 +4872,11 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 21300000, guid: 19a36181cf2ee6e428a381bc41d2df8c,
         type: 3}
+    - target: {fileID: 1850117669776078934, guid: 0d4f70eb95085ef439523e543c376582,
+        type: 3}
+      propertyPath: m_Material
+      value: 
+      objectReference: {fileID: 2100000, guid: 35630e38b4e5ffb40b44ec5348b4333f, type: 2}
     - target: {fileID: 4488871477256746127, guid: 0d4f70eb95085ef439523e543c376582,
         type: 3}
       propertyPath: m_Pivot.x
@@ -5056,6 +5076,11 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 21300000, guid: a52b44ec02233ef40a9dc0d59cf05563,
         type: 3}
+    - target: {fileID: 1850117669776078934, guid: 0d4f70eb95085ef439523e543c376582,
+        type: 3}
+      propertyPath: m_Material
+      value: 
+      objectReference: {fileID: 2100000, guid: 35630e38b4e5ffb40b44ec5348b4333f, type: 2}
     - target: {fileID: 4488871477256746127, guid: 0d4f70eb95085ef439523e543c376582,
         type: 3}
       propertyPath: m_Pivot.x

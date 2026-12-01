@@ -1,12 +1,13 @@
 # Udon Player Pickup
 Scripts and prefab to allow players to pickup each others, with a few extra options and features!
 
-Current state of the repository is under development, an early release is available, but a few quirks and bugs are to be expected!
+Current state of the repository is under development, early releases are available, but a few quirks and bugs are to be expected!
+
+**There is no vibecode in this project.**
 
 # Planned features
 
 ## Done
-
 - [X] Hand grab
 - [X] Feet grab
 - [X] Grabbed player can break free by moving
@@ -16,11 +17,9 @@ Current state of the repository is under development, an early release is availa
 - [X] Throw players when releasing them
 - [X] Editor option to restrict grab relative to size
 - [X] Info UI presenting controls and settings
+- [X] Increase follow velocity depending on distance between player and the bone to follow
 
 ## To Do
-
-- [ ] Increase bone follow velocity depending on grabber's size
-- [ ] Increase throw force depending on grabber's size
 - [ ] Make picked up players follow the grabber's limb rotation
 - [ ] Allow world creator to chose between grab and use input to avoid collision with other features
 - [ ] Make throwing players easier

@@ -1,6 +1,7 @@
 # Next Update
 ## New
-- Temporary simple tutorial text in config prefab.
+- Dynamic tutorial that changes its features and description on start depending on pickup system config.
+- Auto adapt follow velocity depending on distance between grabbed player and the bone to follow.
 - If Allow Move To Get Free is enabled, GetFreeThreshold will always work even if world creator enters a wrong value.
 ## Change
 - Disabling the system will get free of any grabber.
