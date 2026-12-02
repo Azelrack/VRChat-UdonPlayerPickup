@@ -51,8 +51,11 @@ public class PickupTarget : UdonSharpBehaviour
             var grabberBonePosition = _grabber.GetBonePosition(_boneToFollow);
             var direction = grabberBonePosition - PlayerPosition - _offset;
             var distanceToBone = Vector3.Distance(grabberBonePosition, PlayerPosition);
-            distanceToBone = Math.Min(1, distanceToBone);
-            LocalPlayer.SetVelocity(_followBoneSpeed * direction * distanceToBone);
+
+            // Limit the speed multiplicator, to avoid crazy follow speed that will inevitably create movement stutter
+            var pow = (float)Math.Pow(distanceToBone, 0.4f);
+            pow = Math.Max(1, pow);
+            LocalPlayer.SetVelocity(_followBoneSpeed * direction * pow);
         }
         // Boosted velocity when grabber releases the target
         else if (_isThrown)

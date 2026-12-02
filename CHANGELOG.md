@@ -1,10 +1,10 @@
-# Next Update
+# 0.4.0
 ## New
 - Dynamic tutorial that changes its features and description on start depending on pickup system config.
 - Auto adapt follow velocity depending on distance between grabbed player and the bone to follow.
 - If Allow Move To Get Free is enabled, GetFreeThreshold will always work even if world creator enters a wrong value.
 ## Change
-- Disabling the system will get free of any grabber.
+- Disabling the system will set player free of any grabber.
 ## Fix
 - Disabling the system with someone in hand could let them stuck.
 
