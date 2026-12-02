@@ -3,7 +3,7 @@ Scripts and prefab to allow players to pickup each others, with a few extra opti
 
 Current state of the repository is under development, early releases are available, but a few quirks and bugs are to be expected!
 
-**There is no vibecode in this project.**
+**I do not vibecode, this project is hand made.**
 
 # Planned features
 
