@@ -20,7 +20,8 @@ Current state of the repository is under development, early releases are availab
 - [X] Increase follow velocity depending on distance between player and the bone to follow
 
 ## To Do
-- [ ] Make picked up players follow the grabber's limb rotation
+- [ ] Adapt the offset to the grabber's limb rotation
+- [ ] Make picked up players rotate based on the grabber's limb rotation
 - [ ] Allow world creator to chose between grab and use input to avoid collision with other features
 - [ ] Make throwing players easier
 - [ ] Attach grabbed player to a bone

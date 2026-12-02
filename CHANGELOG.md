@@ -1,4 +1,4 @@
-# 0.4.0
+# 0.4.0 - Dynamic tutorial and adaptive follow speed
 ## New
 - Dynamic tutorial that changes its features and description on start depending on pickup system config.
 - Auto adapt follow velocity depending on distance between grabbed player and the bone to follow.
