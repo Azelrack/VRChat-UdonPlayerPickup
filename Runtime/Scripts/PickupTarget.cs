@@ -33,7 +33,7 @@ public class PickupTarget : UdonSharpBehaviour
     [SerializeField] private HumanBodyBones _boneToFollow;
 
     private VRCPlayerApi LocalPlayer => Networking.LocalPlayer;
-    private Vector3 PlayerPosition => LocalPlayer.GetPosition();
+    private Vector3 PlayerPosition => LocalPlayer.GetBonePosition(HumanBodyBones.Hips);
     private bool AllowMoveToGetFree => _pickupCommonConfig.AllowMoveToGetFree;
     private float GetFreeThreshold => Math.Max(1, _pickupCommonConfig.GetFreeThreshold);
     private bool AllowStealingFromGrab => _pickupCommonConfig.AllowStealingFromGrab;

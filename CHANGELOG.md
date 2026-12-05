@@ -1,3 +1,7 @@
+# 0.4.1 - Fix for position offset
+## Fix
+- Grabbing someone would shift them up.
+
 # 0.4.0 - Dynamic tutorial and adaptive follow speed
 ## New
 - Dynamic tutorial that changes its features and description on start depending on pickup system config.
