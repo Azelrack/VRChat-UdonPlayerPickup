@@ -44,6 +44,8 @@ You can try most of my systems by visiting [this world](https://vrchat.com/home/
 And that's all, your pickup system is ready to use!
 
 # How to use ?
+<img width="1571" height="662" alt="image" src="https://github.com/user-attachments/assets/8f86f87a-3c29-4226-930f-3f0947e548dd" />
+
 ## In VR
 Use the grab gesture of your controllers to pickup a player, double grab to pick them up with your feet instead, if feet grabbers are installed on world.
 
