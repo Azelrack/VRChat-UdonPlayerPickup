@@ -1,3 +1,7 @@
+# 0.4.2 - Fix for get free in VR
+## Fix
+- Get free threshold was always 1, meaning VR users would often not manage to get free from a grab.
+
 # 0.4.1 - Fix for position offset
 ## Fix
 - Grabbing someone would shift them up.
