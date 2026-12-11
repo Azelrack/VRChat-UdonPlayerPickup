@@ -1,4 +1,6 @@
 # 0.4.2 - Fix for get free in VR
+## New
+- Added a simple debug scene.
 ## Change
 - Using SizeUdonSharpBehaviour as the base of pickup scripts.
 ## Fix
