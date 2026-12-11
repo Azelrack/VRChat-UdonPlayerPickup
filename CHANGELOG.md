@@ -1,4 +1,6 @@
 # 0.4.2 - Fix for get free in VR
+## Change
+- Using SizeUdonSharpBehaviour as the base of pickup scripts.
 ## Fix
 - Get free threshold was always 1, meaning VR users would often not manage to get free from a grab.
 

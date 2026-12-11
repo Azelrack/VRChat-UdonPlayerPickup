@@ -6,7 +6,8 @@
         "Unity.TextMeshPro",
         "VRC.Udon",
         "VRC.Udon.Editor",
-        "VRC.SDKBase"
+        "VRC.SDKBase",
+        "Azelrack.CommonTools"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],

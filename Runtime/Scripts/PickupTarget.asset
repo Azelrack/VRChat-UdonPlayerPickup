@@ -21,7 +21,7 @@ MonoBehaviour:
   compiledVersion: 2
   behaviourSyncMode: 0
   hasInteractEvent: 0
-  scriptID: -1942800697934145146
+  scriptID: -4653560401443780547
   serializationData:
     SerializedFormat: 2
     SerializedBytes: 
@@ -272,7 +272,7 @@ MonoBehaviour:
       Data: 14|System.RuntimeType, mscorlib
     - Name: 
       Entry: 1
-      Data: PickupCommonConfig, Azelrack.PlayerPickup
+      Data: Azelrack.PlayerPickup.PickupCommonConfig, Azelrack.PlayerPickup
     - Name: 
       Entry: 8
       Data: 
@@ -440,7 +440,7 @@ MonoBehaviour:
       Data: 26|UnityEngine.HeaderAttribute, UnityEngine.CoreModule
     - Name: header
       Entry: 1
-      Data: --- Debug ---
+      Data: --- Debug (do not use unless you understand what it does) ---
     - Name: 
       Entry: 8
       Data: 
