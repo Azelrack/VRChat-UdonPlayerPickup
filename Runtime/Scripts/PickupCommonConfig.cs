@@ -13,6 +13,9 @@ namespace Azelrack.PlayerPickup
     public class PickupCommonConfig : SizeUdonSharpBehaviour
     {
         [Header("-- Size Restriction ---")]
+        [Tooltip("Limits the grabbing points scaling to avoid creating titanic players grabbing the whole map issues.")]
+        [Range(10f, 10000f)]
+        [SerializeField] private float _maxGrabScaling = 100f;
 
         [Tooltip("Requires the player trying to pickup another to be at least twice their size.")]
         [SerializeField] private bool _pickupSizeRestriction = true;
@@ -39,6 +42,7 @@ namespace Azelrack.PlayerPickup
         [SerializeField] private GameObject _moveToGetFreeDisplay;
         [SerializeField] private GameObject _stealFromGrabDisplay;
 
+        public float MaxGrabScaling => _maxGrabScaling;
         public bool PickupSizeRestriction => _pickupSizeRestriction;
         public float SizeRestrictionDifference => _sizeRestrictionDifference;
         public float ReferenceSize => _referenceSize;

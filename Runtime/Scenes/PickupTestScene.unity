@@ -1070,6 +1070,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4673251470667173539, guid: db6d9f0dd1050ba42bf7587df825e712,
         type: 3}
+      propertyPath: _maxGrabScaling
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 4673251470667173539, guid: db6d9f0dd1050ba42bf7587df825e712,
+        type: 3}
       propertyPath: _getFreeThreshold
       value: 0.25
       objectReference: {fileID: 0}

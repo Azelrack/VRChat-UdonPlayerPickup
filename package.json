@@ -1,6 +1,6 @@
 {
   "name": "com.azelrack.vrchat-udon-player-pickup",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "displayName": "Udon Player Pickup",
   "description": "Scripts and prefab allowing players to pickup each others, with a extra options and features!",
   "unity": "2022.3",

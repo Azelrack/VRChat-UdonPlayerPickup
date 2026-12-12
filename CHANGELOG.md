@@ -1,4 +1,6 @@
-# Next Release
+# 0.4.3 - Max Grab Scaling an grab fix
+## New
+- Added a "Max Grab Scaling" option to define a maximum size a which the grabbing point stops following the player height, to avoid creating titanic players grabbing the whole map issues, that can cause a lot of confusion to normal sized players.
 ## Fix
 - When grabbing player from one of your own grabbing points, releasing the previous point would release the player from the new one.
 

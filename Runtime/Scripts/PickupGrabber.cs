@@ -107,7 +107,8 @@ namespace Azelrack.PlayerPickup
         {
             if (!player.isLocal)
                 return;
-            transform.localScale = _baseScale * (player.GetAvatarEyeHeightAsMeters() / ReferenceSize);
+            var newHeight = Mathf.Min(player.GetAvatarEyeHeightAsMeters(), _pickupCommonConfig.MaxGrabScaling);
+            transform.localScale = _baseScale * (newHeight / ReferenceSize);
         }
 
         public override void OnPlayerTriggerEnter(VRCPlayerApi player)
