@@ -1,3 +1,7 @@
+# Next Release
+## Fix
+- When grabbing player from one of your own grabbing points, releasing the previous point would release the player from the new one.
+
 # 0.4.2 - Fix for get free in VR
 ## New
 - Added a simple debug scene.
@@ -31,7 +35,7 @@
 - Double press and Foot pickup were not working.
 
 # 0.2.1
-# Fix
+## Fix
 - Updated dependency to Common Tools to fix a missing assembly.
 
 # 0.2.0 - UI Toggles & fixes

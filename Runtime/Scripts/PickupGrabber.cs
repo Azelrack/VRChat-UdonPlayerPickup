@@ -88,7 +88,7 @@ namespace Azelrack.PlayerPickup
 
         private void OnEnable()
         {
-            TryPublishDebug($"Player enabled {_boneToFollow} grab.");
+            TryPublishDebug($"Enabled {_boneToFollow} grab.");
         }
 
         private void OnDisable()
@@ -96,7 +96,7 @@ namespace Azelrack.PlayerPickup
             ReleasePlayers();
             _playersInContact.Clear();
             _playersInGrab.Clear();
-            TryPublishDebug($"Player disabled {_boneToFollow} grab.");
+            TryPublishDebug($"Disabled {_boneToFollow} grab.");
         }
 
         #endregion
@@ -142,24 +142,15 @@ namespace Azelrack.PlayerPickup
                 if (_triggerOnDoublePress)
                 {
                     if (Time.time - _lastPressTime <= _doublePressSpeed)
-                    {
-                        TryPublishDebug("Grab Double Press");
                         GrabPlayers();
-                    }
                     else
                         _lastPressTime = Time.time;
                 }
                 else
-                {
-                    TryPublishDebug("Grab Single Press");
                     GrabPlayers();
-                }
             }
             else
-            {
-                TryPublishDebug("Grab Release Press");
                 ReleasePlayers();
-            }
         }
 
         #endregion
@@ -223,6 +214,7 @@ namespace Azelrack.PlayerPickup
                     nameof(_target.GetReleased),
                     playerToken.Int,
                     Networking.LocalPlayer.playerId,
+                    (int)_boneToFollow,
                     releaseVelocity
                 );
                 TryPublishDebug($"Sent Release Grab Event for {playerToken.Int}");

@@ -121,11 +121,14 @@ namespace Azelrack.PlayerPickup
         }
 
         [NetworkCallable]
-        public void GetReleased(int playerToRelease, int grabberID, Vector3 releaseVelocity)
+        public void GetReleased(int playerToRelease, int grabberID, int boneToFollow, Vector3 releaseVelocity)
         {
             // As a player could have been stolent from its initial grabber,
             // it's important to check current _grabber matches as PickupGrabber is not aware of that.
-            if (playerToRelease != LocalPlayer.playerId || _grabber == null || grabberID != _grabber.playerId)
+            if (playerToRelease != LocalPlayer.playerId
+                || _grabber == null
+                || grabberID != _grabber.playerId
+                || boneToFollow != (int)_boneToFollow)
                 return;
 
             _grabber = null;
