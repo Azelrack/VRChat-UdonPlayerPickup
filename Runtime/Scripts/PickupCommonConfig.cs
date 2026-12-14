@@ -66,7 +66,7 @@ namespace Azelrack.PlayerPickup
             if (_moveToGetFreeDisplay != null)
                 _moveToGetFreeDisplay.SetActive(AllowMoveToGetFree);
             if (_stealFromGrabDisplay != null)
-                _moveToGetFreeDisplay.SetActive(AllowStealingFromGrab);
+                _stealFromGrabDisplay.SetActive(AllowStealingFromGrab);
         }
     }
 }
