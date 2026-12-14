@@ -110,7 +110,11 @@ namespace Azelrack.PlayerPickup
         [NetworkCallable]
         public void GetGrabbed(int playerGrabbed, int grabberID, int boneToFollow, Vector3 offset)
         {
-            if (playerGrabbed != Networking.LocalPlayer.playerId || !AllowStealingFromGrab)
+            if (playerGrabbed != Networking.LocalPlayer.playerId)
+                return;
+
+            // Only allow to "steal" from the same player grab, if stealing is not allowed
+            if (!AllowStealingFromGrab && _grabber != null && grabberID != _grabber.playerId)
                 return;
 
             _grabber = VRCPlayerApi.GetPlayerById(grabberID);
