@@ -26,7 +26,6 @@ namespace Azelrack.PlayerPickup
 
         private float _lastPressTime = 0f;
         private Vector3 _baseScale;
-        private bool _isUserInVR;
 
         [Header("--- Grab Side and Bone ---")]
         [Tooltip("Hand that will trigger the command.")]
@@ -83,7 +82,6 @@ namespace Azelrack.PlayerPickup
         private void Start()
         {
             _baseScale = transform.localScale;
-            _isUserInVR = Networking.LocalPlayer.IsUserInVR();
         }
 
         private void OnEnable()
@@ -164,7 +162,7 @@ namespace Azelrack.PlayerPickup
         /// </summary>
         private void GrabPlayers()
         {
-            if (!_isUserInVR)
+            if (!Networking.LocalPlayer.IsUserInVR())
                 return;
             foreach (DataToken playerToken in _playersInContact.ToArray())
             {
