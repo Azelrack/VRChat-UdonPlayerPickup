@@ -1,6 +1,8 @@
 # Changelog
 
 ## 0.4.4 - Important fix for Allow Steal From Grab
+### New
+- Automated release pipeline.
 ### Fix
 - Disabling "Allow Steal From Grab" would break all grab.
 - Steal from grab tutorial was not properly toggled.
