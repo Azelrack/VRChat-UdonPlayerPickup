@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.5
+### Change
+- Cleaned prefab config
+- Updated naming conventions in CommonTools.
+
 ## 0.4.4 - Important fix for Allow Steal From Grab
 ### New
 - Automated release pipeline.

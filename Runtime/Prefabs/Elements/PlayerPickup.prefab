@@ -57,13 +57,18 @@ MonoBehaviour:
     PrefabModifications: []
     SerializationNodes: []
   _udonSharpBackingUdonBehaviour: {fileID: 1039365715785136024}
+  _debugLogs: 0
   _referenceSize: 1.7
+  _maxGrabScaling: 100
   _pickupSizeRestriction: 1
   _sizeRestrictionDifference: 1.4
   _allowMoveToGetFree: 1
   _getFreeThreshold: 0.5
   _allowStealingFromGrab: 1
-  _debugLogs: 0
+  _sizeRestrictionText: {fileID: 0}
+  _sizeRestrictionDisplay: {fileID: 0}
+  _moveToGetFreeDisplay: {fileID: 0}
+  _stealFromGrabDisplay: {fileID: 0}
 --- !u!114 &1039365715785136024
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -80,6 +80,7 @@ namespace Azelrack.PlayerPickup
 
         public override void OnPlayerJoined(VRCPlayerApi player)
         {
+            base.OnPlayerJoined(player);
             if (_debugMode && !player.isLocal)
             {
                 _grabber = player;
@@ -105,7 +106,7 @@ namespace Azelrack.PlayerPickup
 
         #endregion
 
-        private void TryPublishDebug(string message) => _pickupCommonConfig.TryPublishDebug(message);
+        private void TryPublishDebug(string message) => _pickupCommonConfig._TryPublishDebug(message);
 
         [NetworkCallable]
         public void GetGrabbed(int playerGrabbed, int grabberID, int boneToFollow, Vector3 offset)

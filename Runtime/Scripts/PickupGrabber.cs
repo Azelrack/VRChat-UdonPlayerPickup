@@ -154,7 +154,7 @@ namespace Azelrack.PlayerPickup
 
         #endregion
 
-        private void TryPublishDebug(string message) => _pickupCommonConfig.TryPublishDebug(message);
+        private void TryPublishDebug(string message) => _pickupCommonConfig._TryPublishDebug(message);
 
         /// <summary>
         /// Calculates grabbed offset and sends network event for <see cref="PickupTarget"/>
